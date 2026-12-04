@@ -40,9 +40,9 @@ int main()
             uns = n - uns - 1;
         rmin = min(rmin, uns);
         rmax = max(rmax, uns);
-        cout << "uns: " << uns << endl;
+        //cout << "uns: " << uns << endl;
     }
-    //cout << rmin << " " << rmax;
+    cout << rmin << " " << rmax;
     
     return 0;
 }
