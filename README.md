@@ -307,9 +307,14 @@ Data Structures &amp; Algorithms learning journey and competitive programming so
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0136-single-number](https://github.com/gholandalb/DSA/tree/main/LeetCode/Easy/0136-single-number/) | Easy |
+| [0191-number-of-1-bits](https://github.com/gholandalb/DSA/tree/main/LeetCode/Easy/0191-number-of-1-bits/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/gholandalb/DSA/tree/main/LeetCode/Medium/0287-find-the-duplicate-number/) | Medium |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0287-find-the-duplicate-number](https://github.com/gholandalb/DSA/tree/main/LeetCode/Medium/0287-find-the-duplicate-number/) | Medium |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0191-number-of-1-bits](https://github.com/gholandalb/DSA/tree/main/LeetCode/Easy/0191-number-of-1-bits/) | Easy |
 <!---LeetCode Topics End-->
