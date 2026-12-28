@@ -1,5 +1,5 @@
 # DSA
-Data Structures &amp; Competitive Programming stuff
+Data Structures, Algorithms &amp; Competitive Programming stuff
 
 ## Codeforces
 
