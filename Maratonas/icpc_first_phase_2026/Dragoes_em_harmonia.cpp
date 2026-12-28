@@ -2,47 +2,119 @@
 using namespace std;
 
 typedef long long           ll;
-typedef long double         ld;
-typedef pair<int,int>       pii;
-typedef pair<ll,ll>         pll;
 typedef vector<int>         vi;
 typedef vector<ll>          vll;
-typedef vector<pii>         vpii;
 
+#define endl           '\n'
+#define _              ios::sync_with_stdio(false); cin.tie(nullptr);
 #define pb             push_back
 #define mp             make_pair
-#define fi             first
-#define se             second
-#define MAXN 1010
-int n, m;
-char[MAXN][MAXN];
 
-int n2, m2;
-char b[MAXN][MAXN], c[MAXN][MAXN];
+const int INF = INT_MAX;
+vector<vector<char>> grid;
+int n, m; 
 
-bool igual()
+vector<vector<char>> girar(vector<vector<char>> v)
 {
-    if (m2 == )
+    vector<vector<char>> temp = v;
+    for (int j = 0; j < m; j++) 
+    {
+        for (int i = 0; i < n; i++)
+        {
+            temp[i][j] = v[j][n - i - 1];  
+        }
+    }
+    return temp;
 }
 
-
-
-int main()
+vector<vector<char>> inverteri(vector<vector<char>> v)
 {
-    ios_base::sync_with_stdio(false);
-    cin.tie(NULL);
+    vector<vector<char>> temp(n, vector<char>(m));
+    for (int i = 0; i < n; i++) 
+    {
+        for (int j = 0; j < m; j++)
+        {
+            temp[i][j] = v[n-i - 1][j];
+        }
+    }
+    return temp;
+}
+vector<vector<char>> inverterj(vector<vector<char>> v)
+{
+    vector<vector<char>> temp(n, vector<char>(m));
+    for (int i = 0; i < n; i++) 
+    {
+        for (int j = 0; j < m; j++)
+        {
+            temp[i][j] = v[i][m - j -1 ];
+        }
+    }
+    return temp;
+}
 
-    int n, m;
+// bool verificar(vector<vector<char>> v)
+// {
+//     for (int i = 0; i < n; i++) 
+//     {
+//         for (int j = 0; j < m; j++)
+//         {
+//             cout << v[i][j];
+//         }
+//         cout << endl;
+//     }
+//     return true;
+// }
+
+
+
+void solve()
+{
     cin >> n >> m;
-    vector<vector<int>> grid(n)(m);
+    grid.assign(n, vector<char>(m));
     for (int i = 0; i < n; i++)
     {
         for (int j = 0; j < m; j++)
+        {
             cin >> grid[i][j];
+        }
     }
+    int ans = 1;
+    vector<vector<char>> temp;
+    temp = inverteri(grid);
+    if (temp == grid)
+        ans++;
+    temp = grid;
+    if (n == m)
+    {
+        for (int i = 0; i < 3;i++)
+        {
+            temp = girar(temp);
+            if (temp == grid)
+                ans++;
+            temp = inverteri(temp);
+            if (temp == grid)
+                ans++;
+            temp = inverteri(temp);
+        }
+    }
+    else {
+        temp = grid;
+        temp = inverterj(temp);
+        if (temp == grid)
+            ans++;
+        temp = inverteri(temp);
+        if (temp == grid)
+            ans++;
+        
+    }
+    cout << ans;
+}
 
-    int ans = 0;
-    for (int i )
-    
 
+int main(){ _
+    int t = 1; 
+    //cin >> t;
+    while(t--)
+        solve();
+    return 0;
 }
